@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Reproductor Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="player">
+        <div class="now-playing">
+            <img id="cover" src="https://via.placeholder.com/300" alt="Portada">
+            <h2 id="track-title">Cargando...</h2>
+            <h3 id="track-artist">Artista</h3>
+        </div>
+
+        <div class="progress-container" id="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <div class="time-codes">
+            <span id="current-time">0:00</span>
+            <span id="duration">0:00</span>
+        </div>
+
+        <audio id="audio-player"></audio>
+
+        <div class="main-controls">
+            <button id="shuffle-btn" title="Modo Aleatorio">🔀</button>
+            <button id="prev-btn">⏮</button>
+            <button id="play-pause-btn">▶</button>
+            <button id="next-btn">⏭</button>
+            <button id="like-btn" title="Favorito">♡</button>
+        </div>
+
+        <ul id="playlist"></ul>
+
+        <div class="favorites-section">
+            <h4>TUS FAVORITOS ❤️</h4>
+            <ul id="favorites-list"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
